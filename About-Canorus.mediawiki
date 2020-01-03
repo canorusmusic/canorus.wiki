@@ -1,7 +1,7 @@
 ''Canorus'' is a free next generation cross-platform music score editor.
 
 == History ==
-[[Image:NoteEdit-2.8.1-mainwindow.png|thumb|400px|''NoteEdit 2.8.1 running on KDE3 under Linux'']]
+[[NoteEdit-2.8.1-mainwindow.png|thumb|400px|''NoteEdit 2.8.1 running on KDE3 under Linux'']]
 ''Canorus'' could be called the sequel of [http://noteedit.berlios.de NoteEdit], a well-known [http://www.kde.org KDE] music score editor. ''NoteEdit'' was the child of one man ('''Dr. Jörg Anders''' from university in Chemnitz, Germany). Mr. Anders put a great effort into the project and ''NoteEdit'' is still one of the most usable music score editors available for Linux. However, in August 2004, Mr. Anders dropped ''NoteEdit'' due to some unknown, or rather, poorly-understood reasons (see [http://ccrma-mail.stanford.edu/pipermail/planetccrma/2004-August/005924.html here]). The last officially released version was ''NoteEdit v2.7.3''.
 
 A couple of months later, a new development team was formed and a fresh wind blew. The development team consisted of:
@@ -20,7 +20,7 @@ A couple of months later, a new development team was formed and a fresh wind ble
 See [http://www.archives.nd.edu/cgi-bin/lookup.pl?stem=canorus&ending=] for technical description of the word :)
 
 == Canorus vision ==
-[[Image:Canorus-0.1.0-harmonyanalyzer.png|thumb|500px|''Canorus 0.1.0 with HarmonyAnalyzer plugin showing unlimited possibilities when using plugins to extend Canorus functionality'']]
+[[Canorus-0.1.0-harmonyanalyzer.png|thumb|500px|''Canorus 0.1.0 with HarmonyAnalyzer plugin showing unlimited possibilities when using plugins to extend Canorus functionality'']]
 ''Canorus'' should introduce breakthrough features for a music score editor application like a scripting language support, plugins subsystem (plugins written in Python and Ruby or natively compiled library) - similar to extensions in [http://mozilla.org/firefox FireFox], open XML-based score file format, similar score structures to Lilypond in order to achieve better interoperability, source view of the score with a real-time parser, multiple viewports on the same music score and more (experimental features like 3D score view?)!
 
 It should introduce a new way of music representation and a brand new user interface for a composer (unfortunately, most of the serious composers still use pencil&paper).
@@ -33,7 +33,7 @@ Simply: Because we don't need another commercial-bloaty music score editor which
 As you could see, all of the above mentioned goals were achievable by making ''Canorus'' free software. We never regret it.
 
 == Development team ==
-[[Image:Canorus_development_team_2006.jpg]]
+[[Canorus_development_team_2006.jpg]]
 
 ''Canorus developers meeting, Tübingen, Germany, July 2006.''
 ''From left: '''Reinhard Katzmann''', '''Matevž Jekovec''', '''Georg Rudolph'''''
