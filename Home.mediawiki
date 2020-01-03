@@ -143,6 +143,6 @@ See [[Features]] for the current status and our [[Roadmap]].
 == Sponsors ==
 We would like to thank '''Github''', and before that '''SourceForge''' and '''BerliOS''' for hosting our project site (bugtracker, wiki, mailing lists, SVN/git, files bandwidth etc.).
 
-If you would like to sponsor our project, don't hesitate to contact us using [https://sourceforge.net/mail/?group_id=174904 development mailing list]. Small donations or implementation of a desired feature by ''Canorus'' core developers from the first hand can be sponsored.
+If you would like to sponsor our project, don't hesitate to contact us by opening a github issue and we will provide you further information regarding the sponsorship. Small donations or implementation of a desired feature by ''Canorus'' core developers from the first hand can be sponsored.
 
 ''Canorus'' is a member of the [http://linuxaudio.org/en/about.html Linux Audio Consortium].
