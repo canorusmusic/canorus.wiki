@@ -140,9 +140,6 @@ See [[Features]] for the current status and our [[Roadmap]].
 * MusicXml basic import
 * Midi export, basic import
 
-== Developers ==
-'''See [[Developers Guide]] and get started!'''
-
 == Sponsors ==
 We would like to thank '''Github''', and before that '''SourceForge''' and '''BerliOS''' for hosting our project site (bugtracker, wiki, mailing lists, SVN/git, files bandwidth etc.).
 
