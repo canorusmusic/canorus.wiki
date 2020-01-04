@@ -4,8 +4,7 @@ __NOTOC__
 ''Canorus'' is free (libre) software, licensed under GNU GPL. This means that the program source code is available to public, anyone is welcome to research how the program works, participate in its development, freely distribute the program and spread the word! Read more on [[About Canorus]] page.
 
 <blockquote style="background: white; border: 2px solid orange; padding: 1em;">
-Latest stable release (''18 Jun 2018''): '''0.7.3rc3''', '''[https://github.com/canorusmusic/canorus/archive/0.7.3rc3.zip source]''', '''[https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3 release notes]''',
-'''[[KnownBugs-0.7|known bugs!]]''',
+Latest stable release (''18 Jun 2018''): '''0.7.3rc3''', '''[https://github.com/canorusmusic/canorus/archive/0.7.3rc3.zip download source]''', '''[https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3 release notes]''',
 '''[https://github.com/canorusmusic/canorus/issues report a bug]'''
 </blockquote>
 
@@ -20,7 +19,11 @@ See [[Features]] for the current status and our [[Roadmap]].
 * ''2 Jan 2020'' Support for chord names with printing support has been added. User can put a chord name using the lilypond syntax (e.g. cis:m for C# minor) and is parsed. If there is a syntax error, the note checks underlines it accordingly. See the screenshot below.
 [[Canorus-chord-names.png]]
 * ''22 Jul 2019'' Canorus summer meeting 2019 in Tübingen is finished. We successfully migrated from Sourceforge to Github including all the issues and codebase, we started using git instead of SVN, and set up continuous integration.
+* ''18 Jun 2018'' [https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3 Canorus 0.7.3rc3] has been released post-LAC 2018! Thanks for your feedback.
 * ''10 Jun 2018'' Canorus team attended [https://lac.linuxaudio.org/2018/ LAC 2018] in Berlin, Germany, and had a workshop on Canorus. Check out the [https://media.ccc.de/v/minilac16-canorusanext Video footage].
+* ''4 Jun 2018'' [https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc2 Canorus 0.7.3rc2] has been released just before LAC 2018!
+* ''20 May 2017'' [https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc1 Canorus 0.7.3rc1] has been released!
+* ''11 Apr 2016'' [https://github.com/canorusmusic/canorus/releases/tag/0.7.2rc1 Canorus 0.7.2rc1] has been released!
 * ''10 Apr 2016'' Canorus team attended [https://lac.linuxaudio.org/2016 miniLAC 2016] in Berlin, Germany.
 * ''12 Apr 2015'' Canorus team attended [https://lac.linuxaudio.org/2015/ LAC 2015] in Mainz, Germany.
 * ''21 April 2013'' Today the Team finally released v0.7.1rc1. Me, Reinhard, has been more 'real life' tasks to attend to than I ever expected. This also means we have a feature freeze and hope for translation updates. The current task list for the release is to write an introduction to scripting in Canorus, to fix some bugs (probably mainly from the bug list) of course and to at least update the german translation. Finally Canorus will move tomorrow to the new Sourceforge platform. This means that the repository path will change but also that there will be no longer a page for hiring developers. I hope the SF team will address to that soon. As a side note: Berlios is still alive! There is an impressive list of sponsors available and their team has been restructured. I'm happy to hear that the platform still lives, so we can offer alternative download there as well.
