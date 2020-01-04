@@ -29,10 +29,22 @@ See [[Missing Features]] for the detailed list of current features that needed t
 * Optimize rendering speed
 * Extended keyboard bindings
 * Guitar fret support
-* Chord markings
-== <font color=blue> Current release '''0.7.1''': Soon to be Released </font> ==
+
+== <font color=blue> Current release '''0.7.4''': to be release soon</font> ==
+* Chord marks
+
+== Version '''0.7.3''': Done. Released May 2017 - April 2018 ==
+* RC1, RC2, RC3 available
+* Complete change list currently at [https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc1/]
+
+== Version '''0.7.2''': Done. Released April 2015 ==
 * RC1 available
-* Complete change list currently at [https://sourceforge.net/projects/canorus/files/0.7.1/]
+* Complete change list currently at [https://github.com/canorusmusic/canorus/releases/tag/0.7.2rc1/]
+
+== Version '''0.7.1''': Done. Released April 2013==
+* RC1 available
+* Complete change list currently at [https://github.com/canorusmusic/canorus/releases/tag/0.7.1rc1/]
+
 == Version '''0.7''': Done. Released March 2009. ==
 * Added support for printing and preview of score.
 * Added integrated Midi recorder.
