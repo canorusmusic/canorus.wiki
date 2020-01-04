@@ -23,7 +23,7 @@ See [http://www.archives.nd.edu/cgi-bin/lookup.pl?stem=canorus&ending=] for tech
 [[Canorus-0.1.0-harmonyanalyzer.png|thumb|500px|''Canorus 0.1.0 with HarmonyAnalyzer plugin showing unlimited possibilities when using plugins to extend Canorus functionality'']]
 ''Canorus'' should introduce breakthrough features for a music score editor application like a scripting language support, plugins subsystem (plugins written in Python and Ruby or natively compiled library) - similar to extensions in [http://mozilla.org/firefox FireFox], open XML-based score file format, similar score structures to Lilypond in order to achieve better interoperability, source view of the score with a real-time parser, multiple viewports on the same music score and more (experimental features like 3D score view?)!
 
-It should introduce a new way of music representation and a brand new user interface for a composer (unfortunately, most of the serious composers still use pencil&paper).
+It should introduce a new way of music representation and a brand new user interface for a composer (unfortunately, many composers still use pencil&paper, because it provides the flexibility and liberty they need).
 
 == Why free? ==
 Simply: Because we don't need another commercial-bloaty music score editor which dies in a few years and is not compatible with its competitors. Sounds familiar? Actually, things are a bit more complex :)
