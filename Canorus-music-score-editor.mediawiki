@@ -9,7 +9,7 @@ Latest stable release (''18 Jun 2018''): '''0.7.3rc3''', '''[https://github.com/
 </blockquote>
 
 == Current status ==
-'''Warning:''' ''Canorus'' is still beta-software and is '''not''' usable for serious work! Testers and early users are welcome though :)
+'''Warning:''' ''Canorus'' is still beta-software and '''should be used for serious work with care'''! Testers and early users are welcome though :)
 
 See [[Features]] for the current status and our [[Roadmap]].
 
