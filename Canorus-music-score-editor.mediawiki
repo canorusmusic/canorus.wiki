@@ -13,11 +13,11 @@ Latest stable release (''18 Jun 2018''): '''0.7.3rc3''', '''[https://github.com/
 
 See [[Features]] for the current status and our [[Roadmap]].
 
-[[Canorus-all-features-test.png]]
+[[Canorus-all-features-test.png|thumb|400px]]
 
 == News ==
 * ''2 Jan 2020'' Support for chord names with printing support has been added. User can put a chord name using the lilypond syntax (e.g. cis:m for C# minor) and is parsed. If there is a syntax error, the note checks underlines it accordingly. See the screenshot below.
-[[Canorus-chord-names.png]]
+[[Canorus-chord-names.png|thumb|400px]]
 * ''22 Jul 2019'' Canorus summer meeting 2019 in Tübingen is finished. We successfully migrated from Sourceforge to Github including all the issues and codebase, we started using git instead of SVN, and set up continuous integration.
 * ''18 Jun 2018'' [https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3 Canorus 0.7.3rc3] has been released post-LAC 2018! Thanks for your feedback.
 * ''10 Jun 2018'' Canorus team attended [https://lac.linuxaudio.org/2018/ LAC 2018] in Berlin, Germany, and had a workshop on Canorus. Check out the [https://media.ccc.de/v/minilac16-canorusanext Video footage].
