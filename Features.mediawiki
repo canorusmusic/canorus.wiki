@@ -1,0 +1,59 @@
+This is a list of features in ''Canorus'':
+== General ==
+* ''Canorus'' is free software licensed under ([http://www.gnu.org/copyleft/gpl.html GNU GPL]).
+* ''Canorus'' is a cross-platform application and works under Linux, Microsoft Windows and MacOS X.
+* ''Canorus'' is available in 14 languages.
+
+== GUI and usability ==
+* A modern and flexible [http://www.trolltech.com Qt4]-based GUI.
+* Scalable icons and other graphics.
+* Multiple views of the score.
+* Write the score snippets using mouse and keyboard on one or more sheets as composers do and use copy&paste functionality among then.
+* Type the score in [http://www.lilypond.org LilyPond] syntax using the Score Source View.
+* Unlimited Undo/Redo.
+
+== Import/Export ==
+* ''Canorus'' uses its native compressed XML file format.
+* ''Canorus'' supports various resources you can add to score like images, sounds, videos and others stored inside the score.
+* Export to [http://www.lilypond.org LilyPond].
+* Export to [http://www.midi.org Midi].
+* Export to PDF using external typesetter (e.g. LilyPond).
+* Partial import from [http://www.lilypond.org LilyPond] (voice snippets only).
+* Import from [http://www.midi.org Midi].
+* Import from [http://www.recordare.com MusicXML].
+
+== Score elements and tools ==
+* Notes, rests, various barlines.
+* Various key signatures, time signatures and clefs.
+* Triplets and other tuplets.
+* Ties, slurs and phrasing slurs.
+* Tempo marks (BPM), ritardando, accellerando.
+* Fixed dynamic marks (piano, forte etc.), crescendo, decrescendo.
+* Repeat signs (repeat bars, segno, coda).
+* Bookmarks, custom text signs, rehersal marks.
+* Pedal marks.
+* Instrument change.
+* Fingering.
+* Articulation marks (marcato, accent, tenuto, bow marks, trills, pralls etc.).
+* Lyrics.
+* Figured bass.
+* Function marks.
+* Chord names.
+* Transposition and accidentals reinterpretation.
+
+== Printing ==
+* Preview and printing achieved externally by exporting the score to [http://www.lilypond.org LilyPond] and running a PDF viewer application.
+
+== Midi ==
+* Playback of the score.
+* Live recording of Midi performance.
+* Insertion of notes and rests using Midi keyboard.
+
+== Extensions ==
+* ''Canorus'' offers an extensions architecture. This allows users to extend ''Canorus'' functionalities or write interfaces for other music applications.
+* Extensions written in Python.
+
+== Scripting ==
+* ''Canorus'' offers its external library for manipulating the score. We use [http://www.swig.org SWIG] to acomplish this task.
+* Bindings for [http://www.python.org Python] language are provided by default.
+* Python Command Line Interface inside ''Canorus''.
