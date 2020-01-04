@@ -1,0 +1,63 @@
+This is a minimum list containing features the music score editor should have.
+
+== 1.0 critical features ==
+This is a list of the work to be done until the final release of ''Canorus'':
+* Rewrite engraver.
+* ScoreViewPort colors only the current voice's notes. ('''done''' for 0.3.0)
+* Multiple selection. ('''done''' for 0.3.0)
+* Lyrics support. ('''done''' for 0.3.0)
+* Slures, Ties, Phrasing slurs ('''done''' for 0.3.0)
+* Repeat barline that actually works. ('''done''' for 0.5.0)
+* Playback scroll. ('''done''' for 0.7.0)
+* General bass markings. ('''done''' for 0.7.0)
+* Function markings placement. ('''done''' for 0.3.0)
+* Stem bracket.
+* Voice instrument. ('''done''' for 0.4.0)
+* MusicXML import/export. ('''import done''' for 0.7.0)
+* Arpeggio.
+* Tuplets. ('''done''' for 0.5.0)
+* Fermata. ('''done''' for 0.5.0)
+* Stacatto, portato, marcato etc. ('''done''' for 0.5.0)
+* Crescendo, decrescendo. ('''done''' for 0.5.0)
+* Pedal markings. ('''done''' for 0.5.0)
+* Fingerings. ('''done''' for 0.5.0)
+* Tablature.
+* Grace notes.
+* All clefs. ('''done''' for 0.4.0)
+* Export/Import MIDI ('''in progress''' for 0.7.0)
+* NoteEdit import/export.
+* MIDI record. ('''done''' for 0.7.0)
+* Document properties. ('''done''' for 0.4.0)
+* Document layout.
+* Undo/Redo. ('''done''' for 0.4.0)
+* Copy/Paste. ('''done''' for 0.4.0)
+* Mute, Solo voice.
+* Auto save. ('''done''' for 0.4.0)
+* Multi-measure rests.
+* Auto bar placement.
+* Keyboard shortcuts settings.
+* Direct printing.  ('''done''' for 0.7.0)
+* Export to PDF.  ('''done''' for 0.7.0)
+* Transpose.  ('''done''' for 0.7.0)
+* New document wizard.
+* Arbitrary text. ('''done''' for 0.5.0)
+* Tempo markings. ('''done''' for 0.5.0)
+* Ritardando, Accellerando. ('''done''' for 0.5.0)
+* 8va, 8bassa.
+* Dal segno, special ending. ('''done''' for 0.5.0)
+* Recently opened documents ('''done''' for 0.5.0)
+* Improve Usability
+
+== Non-critical "cool" features ==
+This is a list of "cool" features which would be awesome to be supported in the future:
+* Intelligent score source view.
+* Show current selection only like in Blender using / key.
+* Bookmark support inside the score and shown bookmarks below the horizontal slider for faster pickup.
+* Modern contemperament notation. Preferebly drawing support or import of vector graphics.
+* 3D score viewport.
+* Rubato rhythm and conducting features (something like tempo envelope for a single voice).
+* Rendering of neums, kievan notes and other styles of music.
+* Text->Speech singing of notes
+* Open engraver engine somehow, so the scripts could change the way notes are rendered.
+* Provide [http://users.skynet.be/solaris/linuxaudio/aeolus.html Aeolus] and other specialized or GM synthesizers for playback.
+* Finale, Sibelius, Noteworhy, Igor's engraver, Encore and other proprietary software file formats import/export.
