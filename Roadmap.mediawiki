@@ -1,13 +1,40 @@
 __NOTOC__
 This page has approximately dates and major features to be implemented upon this date.
-See [[Missing Features]] for the detailed list of current features that needed to be implemented until the final release.
 
-== Future release '''1.0''' ==
+== Future release 1.0 ==
+This is a list of the work to be done until the final release of ''Canorus'':
 * All the features ''NoteEdit'' offered
 * Stability
 * Complete Users guide (into as many languages as translators are available)
 * Implement features the community wants
 * Polished GUI
+* Rewrite engraver.
+* Stem bracket.
+* Arpeggio.
+* Tablature.
+* Grace notes.
+* NoteEdit import/export.
+* Document layout.
+* Mute, Solo voice.
+* Multi-measure rests.
+* Auto bar placement.
+* New document wizard.
+* 8va, 8bassa.
+* Improve Usability
+
+== Non-critical "cool" features ==
+This is a list of "cool" features which would be awesome to be supported in the future:
+* Intelligent score source view.
+* Show current selection only like in Blender using / key.
+* Bookmark support inside the score and shown bookmarks below the horizontal slider for faster pickup.
+* Modern contemperament notation. Preferebly drawing support or import of vector graphics.
+* 3D score viewport.
+* Rubato rhythm and conducting features (something like tempo envelope for a single voice).
+* Rendering of neums, kievan notes and other styles of music.
+* Text->Speech singing of notes
+* Open engraver engine somehow, so the scripts could change the way notes are rendered.
+* Provide [http://users.skynet.be/solaris/linuxaudio/aeolus.html Aeolus] and other specialized or GM synthesizers for playback.
+* Finale, Sibelius, Noteworhy, Igor's engraver, Encore and other proprietary software file formats import/export.
 
 == Future release '''0.8''' ==
 * Redesign rendering of the score (use QGraphicsScene)
