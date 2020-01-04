@@ -128,7 +128,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 * [[Plugins]]
 * [[Function markings | Function marks]]
 * Archived [[File format | XML-based file format]] with resources attached
-* [http://www.trolltech.com Qt4] and cross-platform ability
+* [https://qt.io Qt5] and cross-platform ability
 * Modern user interface (vector graphics for music elements, multiple viewports on a single score)
 * Doxygen documentation
 * Multiple voices - [[Polyphony]] and unlimited number of contexts
@@ -137,7 +137,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 * Transposition
 * Lyrics
 * LilyPond export, basic import
-* MusicXml basic import
+* MusicXml export/import
 * Midi export, basic import
 
 == Sponsors ==
