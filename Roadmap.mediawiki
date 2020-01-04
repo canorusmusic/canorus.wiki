@@ -1,28 +1,7 @@
 __NOTOC__
 This page has approximately dates and major features to be implemented upon this date.
 
-== Future release 1.0 ==
-This is a list of the work to be done until the final release of ''Canorus'':
-* All the features ''NoteEdit'' offered
-* Stability
-* Complete Users guide (into as many languages as translators are available)
-* Implement features the community wants
-* Polished GUI
-* Rewrite engraver.
-* Stem bracket.
-* Arpeggio.
-* Tablature.
-* Grace notes.
-* NoteEdit import/export.
-* Document layout.
-* Mute, Solo voice.
-* Multi-measure rests.
-* Auto bar placement.
-* New document wizard.
-* 8va, 8bassa.
-* Improve Usability
-
-== Non-critical "cool" features ==
+== After 1.0 release, non-critical "cool" features ==
 This is a list of "cool" features which would be awesome to be supported in the future:
 * Intelligent score source view.
 * Show current selection only like in Blender using / key.
@@ -36,26 +15,36 @@ This is a list of "cool" features which would be awesome to be supported in the 
 * Provide [http://users.skynet.be/solaris/linuxaudio/aeolus.html Aeolus] and other specialized or GM synthesizers for playback.
 * Finale, Sibelius, Noteworhy, Igor's engraver, Encore and other proprietary software file formats import/export.
 
+== Future release 1.0 ==
+This is a list of the work to be done until the final release of ''Canorus'':
+* All features ''NoteEdit'' offered.
+* More test scenarios to improve staiblity.
+* Complete Users guide (into as many languages as translators are available).
+* Implement features the community wants.
+* Polished GUI (decide color scheme for icons, offer dark/bright theme).
+* Rewrite engraver for performance (QGraphicsScene?).
+* Stem bracket.
+* Arpeggio.
+* Tablature.
+* Grace notes.
+* LilyPond, ABC music, MusixTeX, PMX, NoteEdit and other import/export filters
+* Document layout.
+* Mute, Solo voice.
+* Multi-measure rests.
+* Auto bar placement.
+* New document wizard.
+* 8va, 8bassa.
+* LilyPond close connectivity, even custom properties Lily tab for every music element.
+
 == Future release '''0.8''' ==
-* Redesign rendering of the score (use QGraphicsScene)
-* Break Canorus into separated modules and libraries
-* Improvement of User Guide
-* Finish Midi implementation
-* Start translation of User Guide into other languages
-* Import and Export of MusicXML and NoteEdit import if time permits
-* LilyPond, ABC music, MusixTeX, PMX and other import/export filters
-* ReAdd Ruby support ?
-* Lily should be able to correctly render every score made by ''Canorus'' - no text collisions etc.
-* Improve test system (unit tests and other methods to automate regression tests)
-* Decision on how to integrate the documentation (pdf/html and tools)
-* Score layout properties (like choir staff group etc.)
-* LilyPond close connectivity, even custom properties Lily tab for every music element
-* Figured bass support
-* Drum support
-* MusicXML import/export
-* Optimize rendering speed
-* Extended keyboard bindings
-* Guitar fret support
+* Break Canorus into separated modules and libraries.
+* User's Guide covering all features to date.
+* Finish Midi import implementation.
+* LilyPond should be able to correctly render every score made by ''Canorus'' - including figured bass, function marks, no text collisions etc.
+* Improve test system (unit tests and other methods to automate regression tests).
+* Basic document layout (like choir staff group, piano group etc.).
+* Drum support.
+* Guitar fret support.
 
 == <font color=blue> Current release '''0.7.4''': to be release soon</font> ==
 * Chord marks
