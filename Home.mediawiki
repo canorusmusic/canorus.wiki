@@ -4,8 +4,8 @@ __NOTOC__
 ''Canorus'' is free (libre) software, licensed under GNU GPL. This means that the program source code is available to public, anyone is welcome to research how the program works, participate in its development, freely distribute the program and spread the word! Read more on [[About Canorus]] page.
 
 <blockquote style="background: white; border: 2px solid orange; padding: 1em;">
-Latest stable release (''18 Jun 2018''): '''0.7.3rc3''', '''[https://github.com/canorusmusic/canorus/archive/0.7.3rc3.zip download source]''', '''[https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3 release notes]''',
-'''[https://github.com/canorusmusic/canorus/issues report a bug]'''
+Latest stable release (''18 Jun 2018''): '''0.7.3rc3''', '''[https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3 download&release notes]''',
+'''[https://github.com/canorusmusic/canorus/issues report a bug]''', '''[https://webchat.freenode.net/ chat live on freenode #canorus]'''
 </blockquote>
 
 == Current status ==
