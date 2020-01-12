@@ -19,13 +19,25 @@ See [[Features]] for the current status and our [[Roadmap]].
 
 * *22 Jul 2019* Canorus summer meeting 2019 in Tübingen is finished. We successfully migrated from Sourceforge to Github including all the issues and codebase, we started using git instead of SVN, and set up continuous integration.
 * *18 Jun 2018* [Canorus 0.7.3rc3](https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3) has been released post-LAC 2018! Thanks for your feedback.
-* *16 Jun 2018* Since our own build service broke we have not provided any binaries for Windows - sorry about that. Window support as well as Mac support are both still available and we try to help anybody having issues with it's own build. 
+* *16 Jun 2018* *Canorus 0.7.3 Binaries for Windows*
+  
+  Since our own build service broke we have not provided any binaries for Windows - sorry about that. Window support as well as Mac support are both still available and we try to help anybody having issues with it's own build. 
   
   During LAC we have been able to create a Windows executable again (a few issues on the build system were fixed for that) using mingw. Unfortunately Qt Company has issues delivering a mingw binary with QtWebEngine, so we have added support to use an external browser showing the html help file. 
   
   Of course anybody who has all dependencies build with the native compiler will be able to use the internal help. Since some years the compiler is free and Qt releases include the compiler, so you do not need to download it separately.
 
   So when 0.7.3 is releases you will get Windows package for installing. If you want to try out the next release-candidate and cannot build it yourself please let us know so we provide Windows binaries.
+
+* *16 Jun 2018* *Canorus 0.7.3rc3 impending*
+  
+  A few days before LAC 2018 in Berlin (which was a great event as everytime I attended) we have released 0.7.3rc2 that contained all changes (mainly fixes) from the last year. On LAC additionally we did a large amount of changes so we are going to release 0.7.3rc3 soon.
+
+  Canorus is now even more stable and usable as before. We have gathered a smaller amount of bug list that we want to fix until 0.8 (and all additional ones that will be reported until then). Also we have a larger amount of features to be done by us or anybody else who wants to contribute to the development.
+
+  We still hope that we can bring back pycli (that is unfortunately not compatible with python 3) into 0.7.3 (or a follow-up release 0.7.3.1), but do not want to wait too long for 0.7.3. This release mainly waits for further translations to be finished.
+
+  Next release is 0.7.4 and I already started to select a few features that I'd like to see in the coming release. Though NoteEdit is gone since a longer time I hope we can add (at least basic) support for importing NoteEdit score. In contrast to other import formats this one is limited to what NoteEdit has supported when we stopped development on it.
 
 * *10 Jun 2018* Canorus team attended [LAC 2018](https://lac.linuxaudio.org/2018/) in Berlin, Germany, and had a workshop on Canorus. Check out the [Video footage](https://media.ccc.de/v/minilac16-canorusanext).
 
