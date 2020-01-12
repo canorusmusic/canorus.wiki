@@ -132,7 +132,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 * *10th Nov 2006* Added Python scripting support.
 * *3th Nov 2006* [[Function marks]] implemented.
 
-== Project highlights ==
+### Project highlights
 * Score source view with on-the-fly parser and rendering to the scoreview
 * [[Command line interface]] & [[Scripting support]]
 * [[Plugins]]
