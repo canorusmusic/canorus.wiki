@@ -137,7 +137,10 @@ See [[Features]] for the current status and our [[Roadmap]].
 * *5th Jun 2007* Canorus 0.3.1 released! This is a bugfix release of version 0.3. See release notes and grab it!
 * *13th May 2007* Canorus 0.3 released! See release notes and grab it!
 * *7th May 2007* Multiple selection implemented. User can now freely place slurs and phrasing slurs by selecting two notes and clicking the slur button. Faster deletion of elements by selecting multiple elements is supported as well.
-* *3rd May 2007* It's been going on quite much in the last month: '''1) migration from bitmap PNG to SVG icons''' and moved the resources out of the executable file, '''2) basic support for ties, slurs and phrasing slurs''' and '''3) complete lyrics support, see [[Users guide]] for information on how to use it'''.
+* *3rd May 2007* It's been going on quite much in the last month:
+  * migration from bitmap PNG to SVG icons and moved the resources out of the executable file,
+  * basic support for ties, slurs and phrasing slurs and
+  * complete lyrics support, see [[Users guide]] for information on how to use it.
 * *31th Mar 2007* [[Developers Guide]] added. Contributions are welcome.
 * *20th Mar 2007* Canorus 0.2.5 released. See release notes and try it!
 * *17th Mar 2007* Canorus now supports the following barlines: single, double, end, repeatOpen, repeatClose, repeatOpenClose and dotted. Repeats don't work yet though.
