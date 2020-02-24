@@ -54,7 +54,7 @@ First sorry for skipping 0.7.1 but the number of important features were to high
 
   The major changes are
   - Speed improvements
-  - Qt5 exmperimental support
+  - Qt5 experimental support
   - Ruler to show the bar number on top of the score view
   - Python 3.x is now supported and required
   - Basic MusicXML export
@@ -65,7 +65,7 @@ First sorry for skipping 0.7.1 but the number of important features were to high
   The Details can be read [here](https://github.com/canorusmusic/canorus/releases/tag/0.7.2rc1).
 
 * *21 April 2013* Today the Team finally released v0.7.1rc1. Me, Reinhard, has been more 'real life' tasks to attend to than I ever expected. This also means we have a feature freeze and hope for translation updates. The current task list for the release is to write an introduction to scripting in Canorus, to fix some bugs (probably mainly from the bug list) of course and to at least update the German translation. Finally Canorus will move tomorrow to the new Sourceforge platform. This means that the repository path will change but also that there will be no longer a page for hiring developers. I hope the SF team will address to that soon. As a side note: Berlios is still alive! There is an impressive list of sponsors available and their team has been restructured. I'm happy to hear that the platform still lives, so we can offer alternative download there as well.
-* *21 Apr 2013* Canorus project page was succesfully moved to Allura. @suamor has a backup of the old project page just in case any problem should occur.
+* *21 Apr 2013* Canorus project page was successfully moved to Allura. @suamor has a backup of the old project page just in case any problem should occur.
 * *25 Jun 2012* An article titled *Computer Aided Melodic Analysis using Suffix Tree* is going to appear on the [International Computer Music Conference 2012](http://www.icmc2012.si). The article presents an innovative approach in detecting themes and other interesting motifs using the [suffix tree data structure](http://en.wikipedia.org/wiki/Suffix_tree). The resulting algorithms were incorporated into the [Harmonia](http://harmoniamusic.sf.net) suite and a plugin for Canorus was implemented to offer an automated analysis of the currently opened score with a single click!
 * *31 Oct 2011* Subversion now again has it's [full history](https://github.com/canorusmusic/canorus/commits/master) on Sourceforge. Also the [https://sourceforge.net/mail/?group_id=174904 mailing lists] are ready but unfortunately it's not up to us to move them, so it might take some time until they are up. [https://sourceforge.net/tracker/?group_id=174904&atid=871093 Patch(es)] already have been moved (was only one). What I like is that the [https://sourceforge.net/apps/mediawiki/canorus/ Wiki Access] is much easier to maintain. Task and Subprojects are not directly supported so I enabled the [https://sourceforge.net/apps/dotproject/canorus/ hosted app "dotProject"] for the task and added all the unfinished subprojects with it's tasks. Also a new commit read-only mailing list was created.
 * *30 Oct 2011* Canorus - The free music score editor - is a program for editing scores, extensible with many import/export formats and scripts or plugins. We are searching you as a new developer especially for
@@ -76,7 +76,7 @@ First sorry for skipping 0.7.1 but the number of important features were to high
 
   - Introduction of contemporary music edition features like microtonal music input
 
-  - QS Developer working on finding problems, reporting and fixing them (including but not limited to Unit Test Modules and integrational test modules, plugins and/or scripts)
+  - QS Developer working on finding problems, reporting and fixing them (including but not limited to Unit Test Modules and integration test modules, plugins and/or scripts)
 
   Interested? Just contact our team at http://www.canorus.org
 
@@ -90,7 +90,7 @@ First sorry for skipping 0.7.1 but the number of important features were to high
     * Midi export: Key signature
     * Midi import: Key signature, Time signature, Tempo support
     * Midi import: Automatic autobar
-    * Midi import: Quantisation support for alien notes
+    * Midi import: Quantization support for alien notes
     * Midi import: Support for program numbers, channel names and channel numbers
     * Midi import: Speed improvements
     * Midi I/O: Optimized send() and midiIn() functions
@@ -120,14 +120,14 @@ First sorry for skipping 0.7.1 but the number of important features were to high
   * I'm at the end of committing the transposition code. User can now transpose selection or the whole score from one key to another, for an interval or for a number of semitones.
   * Georg implemented the note entry using a Midi keyboard.
   * Me and Itay implemented the resources subsystem. User can now add any resource (eg. image, sound) to the document and it gets stored along the document.
-* *17th Aug 2008* It's been a while. Appart from the everydays activities and vacations some new stuff got implemented and fixed for the 0.6 release:
+* *17th Aug 2008* It's been a while. Apart from the everydays activities and vacations some new stuff got implemented and fixed for the 0.6 release:
   * Many stability and use-case issues has been resolved (copy/paste improvements, lyrics crashes).
   * I just committed the new tuplet code (triplet or custom). It's still in beta state currently and saving/loading needs to be done, but looks promising.
   * Reinhard implemented the new print preview, printing and export to PDF options using the LilyPond SVG backend.
   * Štefan is still working on the plugin interface. See [[PPA]] for details.
 *  *24th Mar 2008* Short summary of march activities
   * Just set up a [[GSoC_PSF_2008|page]] for communication with the PSF (Python Software Foundation) to get one or several Google Summer of Code projects useful for Canorus
-  * Succesfully finished the LAC2008 with many interesting insights, talks and a very succesful workshop presented in Köln
+  * Successfully finished the LAC2008 with many interesting insights, talks and a very successful workshop presented in Köln
   * Some progress in printing and preview. Basic implementation is finished, the main work remaining is to actually print the generated pdf via poppler (preview itself works fine)
   * New Python [[CLI|CLI (Command Line Interface)]] implemented by Štefan Sakalík, our latest new developer in the Canorus team.
 * *22th Feb 2008* Short summary of the last month's news:
