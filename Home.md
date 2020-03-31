@@ -14,6 +14,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 [[Canorus-all-features-test.png]]
 
 ### News
+* *31 Mar 2020* Canorus translations have been exported to [Transifex service](https://www.transifex.com/canorus). Translators can now also contribute their translations using this web service instead of translating Canorus locally and making a pull request.
 * *2 Jan 2020* Support for chord names with printing support has been added. User can put a chord name using the lilypond syntax (e.g. cis:m for C# minor) and is parsed. If there is a syntax error, the note checks underlines it accordingly. See the screenshot below.
 [[Canorus-chord-names.png]]
 
