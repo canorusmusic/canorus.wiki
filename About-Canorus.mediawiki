@@ -5,9 +5,9 @@
 ''Canorus'' could be called the sequel of [http://noteedit.berlios.de NoteEdit], a well-known [http://www.kde.org KDE] music score editor. ''NoteEdit'' was the child of one man ('''dr. Jörg Anders''' from University in Chemnitz, Germany). Mr. Anders put a great effort into the project and ''NoteEdit'' is still one of the most usable music score editors available for Linux. However, in August 2004, Mr. Anders dropped ''NoteEdit'' due to some unknown, or rather, poorly-understood reasons (see [http://ccrma-mail.stanford.edu/pipermail/planetccrma/2004-August/005924.html here]). The last officially released version was ''NoteEdit v2.7.3''.
 
 A couple of months later, a new development team was formed and a fresh wind blew. The development team consisted of:
-* Reinhard Katzmann (project leader)
-* Matevž Jekovec (developer, composer)
-* Georg Rudolph (LilyPond meister)
+* Reinhard Katzmann aka @suamor (project leader)
+* Matevž Jekovec aka @matevz (developer, composer)
+* Georg Rudolph aka @itsgeorg (LilyPond meister)
 * Leon Vinken (MusicXML meister)
 
 ''NoteEdit'' was still maintained and some interesting new features were introduced (GCC4.x compatibility, direct printing support using various engravers, many GUI improvements and new translations). After many of hours spent planning (a move to Qt4 was inevitable) and bug hunting, several problems became apparent. Most notably, ''NoteEdit'' had a poorly-designed base, a strong KDE3 dependency, used the TSE3 MIDI library (which worked flawlessly only on Linux), and suffered from a lack of developer documentation. A rewrite was needed, but rather than rewrite a program originally written for the KDE environment only, ''NoteEdit'' developers decided to create a new project based on object-oriented programming and Qt4 from the beginning with portability and openness in mind. ''Canorus'' was born.
@@ -36,4 +36,4 @@ As you could see, all of the above mentioned goals were achievable by making ''C
 [[Canorus_development_team_2006.jpg]]
 
 ''Canorus developers meeting, Tübingen, Germany, July 2006.''
-''From left: '''Reinhard Katzmann''', '''Matevž Jekovec''', '''Georg Rudolph'''''
+''From left: '''Reinhard Katzmann (@suamor)''', '''Matevž Jekovec (@matevz)''', '''Georg Rudolph (@itsgeorg)'''''
