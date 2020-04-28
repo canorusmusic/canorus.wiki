@@ -2,6 +2,7 @@ This page has approximately dates and major features to be implemented upon this
 
 # After 1.0 release, non-critical "cool" features
 This is a list of "cool" features which would be awesome to be supported in the future:
+* Break Canorus into separated modules and libraries (e.g. to easily integrate score view in another Qt app)
 * Intelligent score source view.
 * Show current selection only like in Blender using / key.
 * Bookmark support inside the score and shown bookmarks below the horizontal slider for faster pickup.
@@ -17,35 +18,36 @@ This is a list of "cool" features which would be awesome to be supported in the 
 # Future release 1.0
 This is a list of the work to be done until the final release of ''Canorus'':
 * All features ''NoteEdit'' offered.
-* More test scenarios to improve staiblity.
-* Complete Users guide (into as many languages as translators are available).
-* Implement features the community wants.
 * Polished GUI (decide color scheme for icons, offer dark/bright theme).
-* Rewrite engraver for performance (QGraphicsScene?).
+* LilyPond, ABC music, MusixTeX, PMX, NoteEdit and other import/export filters
+* Improve performance - rewrite engraver (QGraphicsScene?).
+* Translate User's guide into multiple languages.
+* LilyPond close connectivity, even custom properties Lily tab for every music element.
+* Get feedback from community and implement other feature request.
+
+# Future release 0.9
+Ideas for the future release:
 * Stem bracket.
 * Arpeggio.
-* Tablature.
+* Tablature and Guitar fret support.
 * Grace notes.
-* LilyPond, ABC music, MusixTeX, PMX, NoteEdit and other import/export filters
 * Document layout.
 * Mute, Solo voice.
 * Multi-measure rests.
 * Auto bar placement.
 * New document wizard.
 * 8va, 8bassa.
-* LilyPond close connectivity, even custom properties Lily tab for every music element.
 
-# Future release 0.8
-* Break Canorus into separated modules and libraries.
+# Version 0.8 - Working on!
+* See [bug tracker](https://github.com/canorusmusic/canorus/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
 * User's Guide covering all features to date.
-* Finish Midi import implementation.
-* LilyPond should be able to correctly render every score made by Canorus - including figured bass, function marks, no text collisions etc.
-* Improve test system (unit tests and other methods to automate regression tests).
+* Finish Midi import implementation (@itsgeorg).
+* LilyPond should be able to correctly render every score made by Canorus - including figured bass, function marks etc.
+* Create test system (unit tests and other methods to automate regression tests).
 * Basic document layout (like choir staff group, piano group etc.).
 * Drum support.
-* Guitar fret support.
 
-# Current release 0.7.4: Feature complete in Jan 2020, but not released
+# Version 0.7.4: Feature complete in Jan 2020, but not released
 * Python 3 compatibility and Pycli
 * Chord marks
 
