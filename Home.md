@@ -201,4 +201,4 @@ We would like to thank Github, and before that SourceForge and BerliOS for hosti
 
 If you would like to sponsor our project, don't hesitate to contact us by opening a github issue and we will provide you further information regarding the sponsorship. Small donations or implementation of a desired feature by Canorus core developers from the first hand can be sponsored.
 
-Canorus is a member of the [Linux Audio Consortium](http://linuxaudio.org/en/about.html).
+Canorus is a member of the [Linux Audio Consortium](https://linuxaudio.org).
