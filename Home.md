@@ -1,4 +1,4 @@
-*Canorus* is a free extensible music score editor. It supports note writing, import/export of various file formats, MIDI input and output, scripting and more! Using a [Qt framework](qt.io) Canorus offers a fast and modern GUI and cross-platformability. Canorus runs on Linux, Windows and Mac OS X.
+*Canorus* is a free extensible music score editor. It supports note writing, import/export of various file formats, MIDI input and output, scripting and more! Using a [Qt framework](https://qt.io) Canorus offers a fast and modern GUI and cross-platformability. Canorus runs on Linux, Windows and Mac OS X.
 
 Canorus is free (libre) software, licensed under GNU GPL. This means that the program source code is available to public, anyone is welcome to research how the program works, participate in its development, freely distribute the program and spread the word! Read more on [[About Canorus]] page.
 
