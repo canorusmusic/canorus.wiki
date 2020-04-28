@@ -37,6 +37,8 @@ Ideas for the future release:
 * Auto bar placement.
 * New document wizard.
 * 8va, 8bassa.
+* Basic document layout (like choir staff group, piano group etc.).
+* Drum support.
 
 # Version 0.8 - Working on!
 * See [bug tracker](https://github.com/canorusmusic/canorus/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.8)
@@ -44,8 +46,7 @@ Ideas for the future release:
 * Finish Midi import implementation (@itsgeorg).
 * LilyPond should be able to correctly render every score made by Canorus - including figured bass, function marks etc.
 * Create test system (unit tests and other methods to automate regression tests).
-* Basic document layout (like choir staff group, piano group etc.).
-* Drum support.
+* Nightly packages and (portable?) releases for Windows, MacOS, Linux.
 
 # Version 0.7.4: Feature complete in Jan 2020, but not released
 * Python 3 compatibility and Pycli
