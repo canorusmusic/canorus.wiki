@@ -37,7 +37,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 
   Canorus is now even more stable and usable as before. We have gathered a smaller amount of bug list that we want to fix until 0.8 (and all additional ones that will be reported until then). Also we have a larger amount of features to be done by us or anybody else who wants to contribute to the development.
 
-  We still hope that we can bring back pycli (that is unfortunately not compatible with python 3) into 0.7.3 (or a follow-up release 0.7.3.1), but do not want to wait too long for 0.7.3. This release mainly waits for further translations to be finished.
+  @stefan-sakalik is bringing back pycli (that is unfortunately not compatible with python 3) into 0.7.3 (or a follow-up release 0.7.3.1), but we do not want to wait too long for 0.7.3. This release mainly waits for further translations to be finished.
 
   Next release is 0.7.4 and I already started to select a few features that I'd like to see in the coming release. Though NoteEdit is gone since a longer time I hope we can add (at least basic) support for importing NoteEdit score. In contrast to other import formats this one is limited to what NoteEdit has supported when we stopped development on it.
 
@@ -126,16 +126,16 @@ First sorry for skipping 0.7.1 but the number of important features were to high
   * Many stability and use-case issues has been resolved (copy/paste improvements, lyrics crashes).
   * I just committed the new tuplet code (triplet or custom). It's still in beta state currently and saving/loading needs to be done, but looks promising.
   * @suamor implemented the new print preview, printing and export to PDF options using the LilyPond SVG backend.
-  * Štefan is still working on the plugin interface. See [[PPA]] for details.
+  * @stefan-sakalik is still working on the plugin interface. See [[PPA]] for details.
 *  *24th Mar 2008* Short summary of march activities
   * Just set up a [[GSoC_PSF_2008|page]] for communication with the PSF (Python Software Foundation) to get one or several Google Summer of Code projects useful for Canorus
   * Successfully finished the LAC2008 with many interesting insights, talks and a very successful workshop presented in Köln
   * Some progress in printing and preview. Basic implementation is finished, the main work remaining is to actually print the generated pdf via poppler (preview itself works fine)
-  * New Python [[CLI|CLI (Command Line Interface)]] implemented by Štefan Sakalík, our latest new developer in the Canorus team.
+  * New Python [[CLI|CLI (Command Line Interface)]] implemented by @stefan-sakalik, our latest new developer in the Canorus team.
 * *22th Feb 2008* Short summary of the last month's news:
   * Canorus received some bugfixes (Windows .can file format fix, some crashes fixed) in the last month.
   * Work on [Harmonia project](http://harmoniamusic.sf.net) contributed core API changes and new features used in Canorus library. For example, `CADiatonicPitch` (c, cis, des etc.), `CAInterval` (perfect 4th, major 3rd etc.) and `CAPlayableLength` (quarter, whole, half note with 1 dot etc.) has been introduced. This allows us to calculate interval between two notes, add another interval to it and so on. Implementation of "transpose" function is now trivial.
-  * We have a new developer onboard - Štefan Sakalík. He mainly focused into developing an integrated Python CLI inside Canorus. This is useful for debugging and command line score manipulation. See [https://lists.berlios.de/pipermail/canorus-devel/2008-February/000512.html].
+  * We have a new developer onboard - Štefan Sakalík (@stefan-sakalik). He mainly focused into developing an integrated Python CLI inside Canorus. This is useful for debugging and command line score manipulation. See [https://lists.berlios.de/pipermail/canorus-devel/2008-February/000512.html].
   * Canorus is preparing for Linux Audio Conference 2008 held in Cologne from 28th Feb to 2nd March. [Click](http://lac.linuxaudio.org/).
 * *27th Jan 2008* Canorus 0.5 released. Lots of new stuff implemented. Read the release notes, known issues and grab it!
 * *20th Dec 2007* In November, we redesigned some of the Canorus internals. The main goal was to improve the robustness of the score manipulation (eg. insertion, removal of elements which should be present in all voices and mess up other voices in other case etc.). Currently, @matevz is implementing new marks like expression marks, fingering, dynamic, tempo, articulation and other marks (see [[:Image:marks1.png|Screenshot1]] and [[:Image:marks2.png|Screenshot2]]). @suamor is working on the printing support and ''Itay'' on the new *floating widgets* for score view and the new *gzipped file format*.
