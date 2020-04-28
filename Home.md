@@ -14,6 +14,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 [[Canorus-all-features-test.png]]
 
 ### News
+* *28 Apr 2020* [Latest commit](https://github.com/canorusmusic/canorus/commit/a63451b6ef06107fb6d5863dccc356dc11e0fc7b) fixed compilation under just released Ubuntu 20.04. As a consequence fixing obsolete Python threading functions also fixed the [long standing crash many have encountered on exit](https://github.com/canorusmusic/canorus/issues/120). Stay safe!
 * *31 Mar 2020* Canorus translations have been exported to [Transifex service](https://www.transifex.com/canorus). Translators can now, instead of translating Canorus locally and making a github pull request, also contribute their translations using this web service.
 * *2 Jan 2020* Support for chord names with printing support has been added. User can put a chord name using the lilypond syntax (e.g. cis:m for C# minor) and is parsed. If there is a syntax error, the note checks underlines it accordingly. See the screenshot below.
 [[Canorus-chord-names.png]]
