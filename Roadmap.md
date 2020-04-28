@@ -64,38 +64,38 @@ This is a list of the work to be done until the final release of ''Canorus'':
 # Version 0.7: Done. Released Mar 2009
 * Complete change list currently at https://github.com/canorusmusic/canorus/releases/tag/0.7/
 
-# 0.6: planned until end of 2008.
+# Version 0.6: planned until end of 2008.
 Skipped.
 
-# 0.5: planned Dec 2007 - Done. Released Jan 2008
+# Version 0.5: planned Dec 2007 - Done. Released Jan 2008
 * Complete change list currently at https://github.com/canorusmusic/canorus/releases/tag/0.5/
 
-# 0.4: planned for summer 2007 - Done. Released Sep 2007
+# Version 0.4: planned for summer 2007 - Done. Released Sep 2007
 * Complete change list currently at https://github.com/canorusmusic/canorus/releases/tag/0.4/
 
-# 0.3: planned for Mar, Apr 2007 - Done. Released May 2007
+# Version 0.3: planned for Mar, Apr 2007 - Done. Released May 2007
 * Complete change list currently at https://github.com/canorusmusic/canorus/releases/tag/0.3/
 
-# 0.2.5: Released in Mar 2007
+# Version 0.2.5: Released in Mar 2007
 * Complete change list currently at https://github.com/canorusmusic/canorus/releases/tag/0.2.5/
 
-# 0.2: planned for Jan 2007
+# Version 0.2: planned for Jan 2007
 Skipped.
 
-# 0.1: Released in Nov 2006
+# Version 0.1: Released in Nov 2006
 * Plugins support
 * Python support
 * Windows support
 * Config file
 
-# 0.0.5: Released in Oct 2006
+# Version 0.0.5: Released in Oct 2006
 * Improvements on key signature editing, script integration, polyphony and time signature support
 * Polyphony
 
-# 0.0.2: End of Aug 2006 - Might be the first release
+# Version 0.0.2: End of Aug 2006 - Might be the first release
 * Some perspectives, Canorus ML format support
 
-# 0.0.1: End of Jun 2006 - Done, not released though
+# Version 0.0.1: End of Jun 2006 - Done, not released though
 * Score view widget and basic type setting
 
 # Enhanced Prototype: End of May 2006 - Done, but not released
