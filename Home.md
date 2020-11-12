@@ -4,7 +4,7 @@ Canorus is free (libre) software, licensed under GNU GPL. This means that the pr
 
 ### Latest stable release
 (*18 Jun 2018*): **0.7.3rc3**, [download&release notes](https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc3),
-[report a bug](https://github.com/canorusmusic/canorus/issues), [chat live on freenode #canorus](https://webchat.freenode.net/)
+[report a bug](https://github.com/canorusmusic/canorus/issues), [chat live on freenode #canorus](https://kiwiirc.com/client/chat.freenode.net:+6697/?nick=Guest?#canorus)
 
 ### Current status
 **Warning:** Canorus is still beta-software and **should be used for serious work with care (i.e. save a lot)**! Testers and early users are welcome though :)
