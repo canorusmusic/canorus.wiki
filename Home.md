@@ -49,7 +49,7 @@ See [[Features]] for the current status and our [[Roadmap]].
 
 * *20 May 2017* [Canorus 0.7.3rc1](https://github.com/canorusmusic/canorus/releases/tag/0.7.3rc1) has been released!
 
-* *10 Apr 2016* Canorus team attended [miniLAC 2016](https://lac.linuxaudio.org/2016) in Berlin, Germany.
+* *10 Apr 2016* Canorus team attended [miniLAC 2016](https://lac.linuxaudio.org/2016) in Berlin, Germany and presented Canorus in a 1-hour workshop. [Click here to view the presentation!](https://media.ccc.de/v/minilac16-canorusanext)
 
 * *12 Apr 2015* Canorus team attended [LAC 2015](https://lac.linuxaudio.org/2015/) in Mainz, Germany.
 
